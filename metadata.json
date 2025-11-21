@@ -1,0 +1,5 @@
+{
+  "name": "AI Travel Assistant",
+  "description": "A virtual assistant to suggest travel destinations based on text descriptions or identify locations from images, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
